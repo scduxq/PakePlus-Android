@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.703cb013.css",
+    "main.js": "/static/js/main.bca6da21.js",
+    "static/js/107.d9da6301.chunk.js": "/static/js/107.d9da6301.chunk.js",
+    "static/js/933.99c842b6.chunk.js": "/static/js/933.99c842b6.chunk.js",
+    "static/js/970.000b450e.chunk.js": "/static/js/970.000b450e.chunk.js",
+    "static/js/133.88de1e66.chunk.js": "/static/js/133.88de1e66.chunk.js",
+    "static/media/icon.png": "/static/media/icon.699dbd30992c93f3ce21.png",
+    "static/media/login_bg.jpeg": "/static/media/login_bg.269b88298abcc4c54f30.jpeg",
+    "static/media/axios.cjs": "/static/media/axios.31c3c94337ce1bbdeb7e.cjs",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.703cb013.css",
+    "static/js/main.bca6da21.js"
+  ]
+}
